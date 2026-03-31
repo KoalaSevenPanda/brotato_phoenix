@@ -1,0 +1,17 @@
+{
+  "name": "phoenix",
+  "namespace": "gooodgame",
+  "version_number": "2.1.5",
+  "description": "Adds Phoenix as a playable character — a fiery bird with no weapons that ignites and burns all nearby enemies in a radiant flame aura.",
+  "website_url": "https://example.com",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "incompatibilities": [],
+      "authors": ["GooodGame"],
+      "godot_mod": true,
+      "compatible_mod_loader_version": ["3.0.0"],
+      "compatible_game_version": ["1.1.13.2"]
+    }
+  }
+}
